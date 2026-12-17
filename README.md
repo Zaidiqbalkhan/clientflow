@@ -1,5 +1,7 @@
 # ClientFlow
 
+**Live demo:** https://clientflow-zaidiqbalkhan.netlify.app/
+
 A client and invoice manager for freelancers. ClientFlow tracks clients,
 projects, deadlines and payments in one dashboard, so nothing gets lost
 across chat threads, scattered notes and memory.
