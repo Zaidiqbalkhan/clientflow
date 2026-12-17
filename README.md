@@ -94,3 +94,11 @@ src/
 - Invoice PDF generation and email delivery
 - Payment reminders for overdue invoices
 - Multi-currency support
+
+## License
+
+© Zaid Iqbal Khan. All rights reserved.
+
+This project is shared publicly for portfolio and demonstration purposes only.
+No open-source license is granted — please do not copy, redistribute, or use
+this code commercially without written permission.
